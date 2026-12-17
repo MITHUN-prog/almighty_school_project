@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071A3D">
+  <meta name="robots" content="noindex">
+  <title>Admin Login | The Almighty Matriculation School, Manapparai</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/admin-login.css">
+  <script src="js/icons.js"></script>
+  <script src="js/auth-demo.js"></script>
+  <script>
+    // Already signed in (demo)? Go straight to the dashboard.
+    if (window.AuthDemo && AuthDemo.getSession()) location.replace('admin-dashboard.html');
+  </script>
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg" aria-hidden="true">
+    <span class="bg__orb bg__orb--1"></span>
+    <span class="bg__orb bg__orb--2"></span>
+    <span class="bg__orb bg__orb--3"></span>
+    <div class="bg__grid"></div>
+    <canvas class="bg__particles" id="particles"></canvas>
+  </div>
+
+  <main class="login">
+    <!-- Brand panel -->
+    <section class="login__brand" aria-label="School administration portal">
+      <a class="back-link" href="index.html"><svg class="i"><use href="#i-chev-left"></use></svg> Back to School Website</a>
+
+      <div class="brand-block">
+        <span class="crest crest--lg" aria-hidden="true">A</span>
+        <p class="brand-block__the">The</p>
+        <h1 class="brand-block__name">Almighty</h1>
+        <p class="brand-block__sub">Matriculation School · Manapparai</p>
+      </div>
+
+      <div class="brand-copy">
+        <p class="brand-copy__eyebrow"><span></span> Administration Portal</p>
+        <h2>One place to manage <em>every part</em> of school life.</h2>
+        <ul class="brand-copy__list">
+          <li><span><svg class="i"><use href="#i-users"></use></svg></span>Students, teachers &amp; staff records</li>
+          <li><span><svg class="i"><use href="#i-cal-check"></use></svg></span>Attendance, timetables &amp; exams</li>
+          <li><span><svg class="i"><use href="#i-wallet"></use></svg></span>Fee collection &amp; reports</li>
+        </ul>
+      </div>
+
+      <div class="brand-cards" aria-hidden="true">
+        <div class="mini-card mini-card--1"><span class="mini-card__icon"><svg class="i"><use href="#i-trend"></use></svg></span><div><small>Attendance</small><strong>Live overview</strong></div></div>
+        <div class="mini-card mini-card--2"><span class="mini-card__icon mini-card__icon--gold"><svg class="i"><use href="#i-shield"></use></svg></span><div><small>Access</small><strong>Admin only</strong></div></div>
+      </div>
+    </section>
+
+    <!-- Login form -->
+    <section class="login__panel">
+      <div class="card" id="login-card">
+        <div class="card__head">
+          <span class="card__icon"><svg class="i"><use href="#i-shield-lock"></use></svg></span>
+          <h2>Welcome back</h2>
+          <p>Sign in to the school administration dashboard.</p>
+        </div>
+
+        <form id="login-form" novalidate autocomplete="on">
+          <div class="field">
+            <label for="user-id">User ID</label>
+            <div class="input">
+              <svg class="i input__icon"><use href="#i-user"></use></svg>
+              <input id="user-id" name="username" type="text" autocomplete="username" placeholder="Enter your user ID" required>
+            </div>
+            <span class="field__error" id="user-id-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="input">
+              <svg class="i input__icon"><use href="#i-lock"></use></svg>
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+              <button type="button" class="input__toggle" id="toggle-pw" aria-label="Show password" aria-pressed="false">
+                <svg class="i"><use href="#i-eye"></use></svg>
+              </button>
+            </div>
+            <span class="field__error" id="password-error"></span>
+            <p class="caps-warn" id="caps-warn" hidden><svg class="i"><use href="#i-info"></use></svg> Caps Lock is on</p>
+          </div>
+
+          <div class="row">
+            <label class="check">
+              <input type="checkbox" id="remember" name="remember">
+              <span class="check__box"><svg class="i"><use href="#i-check"></use></svg></span>
+              Remember me
+            </label>
+            <!-- FUTURE BACKEND: link to the real password reset flow -->
+            <a href="#" class="link" id="forgot-link">Forgot password?</a>
+          </div>
+
+          <div class="alert" id="login-alert" role="alert" hidden></div>
+
+          <button class="btn btn--gold btn--block btn--lg" type="submit" id="login-btn">
+            <span class="btn__label">Sign in to Dashboard</span>
+            <svg class="i arrow"><use href="#i-arrow-right"></use></svg>
+          </button>
+        </form>
+
+        <!-- Clearly identified demo credentials -->
+        <div class="demo-box">
+          <div class="demo-box__head"><span class="demo-tag">Demo access</span><button type="button" class="link" id="fill-demo">Fill automatically</button></div>
+          <dl>
+            <div><dt>User ID</dt><dd><code>admin</code></dd></div>
+            <div><dt>Password</dt><dd><code>almighty@2026</code></dd></div>
+          </dl>
+          <p>This prototype uses a client-side demonstration login only. It is <strong>not secure authentication</strong> and must be replaced by a server login before real use.</p>
+        </div>
+      </div>
+      <p class="login__foot">© <span id="year">2026</span> The Almighty Matriculation School, Manapparai</p>
+    </section>
+  </main>
+
+  <!-- Forgot password placeholder dialog -->
+  <div class="dialog" id="forgot-dialog" role="dialog" aria-modal="true" aria-labelledby="forgot-title" hidden>
+    <div class="dialog__card">
+      <span class="card__icon"><svg class="i"><use href="#i-mail"></use></svg></span>
+      <h3 id="forgot-title">Password reset</h3>
+      <p>Password reset will be available once the school's secure login server is connected. For now, please contact the school office.</p>
+      <button class="btn btn--royal btn--block" type="button" id="forgot-close">Got it</button>
+    </div>
+  </div>
+</body>
+</html>

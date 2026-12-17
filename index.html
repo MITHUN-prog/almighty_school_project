@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071A3D">
+  <title>The Almighty Matriculation School, Manapparai | Inspiring Young Minds. Building Bright Futures.</title>
+  <meta name="description" content="The Almighty Matriculation School, Manapparai. Explore our learning environment, academics, school life, facilities, events and admissions.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/icons.js"></script>
+  <script src="js/demo-store.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Page loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__crest"><span class="crest crest--xl">A</span></div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <!-- ===================== HEADER / NAVIGATION ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="The Almighty Matriculation School home">
+        <!-- EDIT: to use the real school logo, replace the letter A with
+             <img src="assets/images/logo/logo.png" alt=""> -->
+        <span class="crest" aria-hidden="true">A</span>
+        <span class="brand__name">
+          <small>The</small>
+          <strong>Almighty</strong>
+          <span>Matriculation School · Manapparai</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <div class="nav__mobile-head">
+          <span class="crest" aria-hidden="true">A</span>
+          <strong>Almighty School</strong>
+        </div>
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#academics">Academics</a></li>
+          <li><a class="nav__link" href="#school-life">School Life</a></li>
+          <li><a class="nav__link" href="#facilities">Facilities</a></li>
+          <li><a class="nav__link" href="#admissions">Admissions</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="admin-btn admin-btn--mobile" href="admin-login.html">
+          <svg class="i"><use href="#i-shield-lock"></use></svg> Admin Portal
+        </a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="admin-btn" href="admin-login.html" aria-label="Admin portal login">
+          <span class="admin-btn__icon"><svg class="i"><use href="#i-shield-lock"></use></svg></span>
+          <span class="admin-btn__text">Admin</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+  <div class="nav-overlay" id="nav-overlay" hidden></div>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <!-- Illustrated campus backdrop (always present) -->
+        <svg class="hero__art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0B2559"/><stop offset=".6" stop-color="#123A8C"/><stop offset="1" stop-color="#1A4FBF"/>
+            </linearGradient>
+            <radialGradient id="hsun" cx=".72" cy=".42" r=".45">
+              <stop offset="0" stop-color="#F2C653" stop-opacity=".55"/><stop offset=".4" stop-color="#E8B12A" stop-opacity=".12"/><stop offset="1" stop-color="#E8B12A" stop-opacity="0"/>
+            </radialGradient>
+            <pattern id="hgrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+          </defs>
+          <rect width="1600" height="900" fill="url(#hsky)"/>
+          <rect width="1600" height="900" fill="url(#hsun)"/>
+          <rect width="1600" height="900" fill="url(#hgrid)"/>
+          <g fill="#071A3D" opacity=".55">
+            <path d="M0 720 C 260 660 420 700 640 680 S 1100 640 1600 690 V900 H0Z"/>
+          </g>
+          <!-- campus silhouette -->
+          <g class="hero__campus" fill="#071A3D">
+            <rect x="760" y="520" width="620" height="260"/>
+            <polygon points="740,525 1070,400 1400,525"/>
+            <rect x="1030" y="330" width="80" height="120"/>
+            <polygon points="1020,335 1070,280 1120,335"/>
+            <rect x="1062" y="250" width="16" height="34"/>
+            <rect x="560" y="590" width="220" height="190"/>
+            <rect x="1360" y="580" width="190" height="200"/>
+            <g fill="#F2C653" opacity=".85">
+              <rect x="800" y="560" width="34" height="44" rx="3"/><rect x="860" y="560" width="34" height="44" rx="3"/><rect x="920" y="560" width="34" height="44" rx="3"/><rect x="980" y="560" width="34" height="44" rx="3" opacity=".4"/>
+              <rect x="1126" y="560" width="34" height="44" rx="3" opacity=".4"/><rect x="1186" y="560" width="34" height="44" rx="3"/><rect x="1246" y="560" width="34" height="44" rx="3"/><rect x="1306" y="560" width="34" height="44" rx="3"/>
+              <rect x="800" y="640" width="34" height="44" rx="3" opacity=".4"/><rect x="860" y="640" width="34" height="44" rx="3"/><rect x="920" y="640" width="34" height="44" rx="3"/><rect x="1186" y="640" width="34" height="44" rx="3"/><rect x="1246" y="640" width="34" height="44" rx="3" opacity=".4"/><rect x="1306" y="640" width="34" height="44" rx="3"/>
+              <rect x="1046" y="650" width="48" height="130" rx="24"/>
+              <circle cx="1070" cy="380" r="18"/>
+              <rect x="590" y="620" width="30" height="40" rx="3"/><rect x="650" y="620" width="30" height="40" rx="3" opacity=".4"/><rect x="710" y="620" width="30" height="40" rx="3"/>
+              <rect x="1390" y="610" width="30" height="40" rx="3"/><rect x="1450" y="610" width="30" height="40" rx="3"/><rect x="1500" y="610" width="30" height="40" rx="3" opacity=".4"/>
+            </g>
+          </g>
+          <g fill="#050F26"><path d="M0 780 C 400 760 800 800 1600 770 V900 H0Z"/></g>
+          <g fill="#ffffff" class="hero__stars">
+            <circle cx="180" cy="140" r="1.6"/><circle cx="420" cy="90" r="1.2"/><circle cx="640" cy="180" r="1.4"/><circle cx="930" cy="110" r="1.1"/><circle cx="1260" cy="160" r="1.5"/><circle cx="1480" cy="80" r="1.2"/><circle cx="300" cy="300" r="1"/><circle cx="1400" cy="300" r="1"/>
+          </g>
+        </svg>
+        <!-- Sample royalty-free campus photo. EDIT: replace assets/images/hero/hero.jpg with a real school photo (about 2400×1400). -->
+        <img class="hero__img" src="assets/images/hero/hero.jpg" alt="" fetchpriority="high">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <!-- Floating decorative elements -->
+      <div class="hero__floaters" aria-hidden="true">
+        <span class="floater floater--1"><svg class="i"><use href="#i-book-open"></use></svg></span>
+        <span class="floater floater--2"><svg class="i"><use href="#i-star"></use></svg></span>
+        <span class="floater floater--3"><svg class="i"><use href="#i-flask"></use></svg></span>
+        <span class="floater floater--4"><svg class="i"><use href="#i-grad"></use></svg></span>
+        <span class="orb orb--1"></span><span class="orb orb--2"></span>
+        <span class="ring ring--1"></span><span class="ring ring--2"></span>
+      </div>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow" data-hero>
+          <span class="hero__eyebrow-line"></span>The Almighty Matriculation School · Manapparai
+        </p>
+        <h1 class="hero__title" id="hero-title" data-hero>
+          <span class="line"><span class="word">Inspiring</span> <span class="word">Young</span> <span class="word">Minds.</span></span>
+          <span class="line"><em class="gold-text"><span class="word">Building</span> <span class="word">Bright</span> <span class="word">Futures.</span></em></span>
+        </h1>
+        <p class="hero__lead" data-hero>
+          A place to learn with confidence, discover individual strengths and grow into
+          responsible, capable citizens.
+        </p>
+        <div class="hero__actions" data-hero>
+          <a class="btn btn--gold btn--lg" href="#about">Explore Our School <svg class="i arrow"><use href="#i-arrow-right"></use></svg></a>
+          <a class="btn btn--ghost btn--lg" href="#admissions">Admissions Enquiry</a>
+        </div>
+        <ul class="hero__chips" data-hero>
+          <li><svg class="i"><use href="#i-shield"></use></svg> Values-driven learning</li>
+          <li><svg class="i"><use href="#i-users"></use></svg> Caring teachers</li>
+          <li><svg class="i"><use href="#i-trophy"></use></svg> Holistic growth</li>
+        </ul>
+      </div>
+
+      <a class="hero__scroll" href="#highlights" aria-label="Scroll to next section">
+        <span class="hero__mouse"><span></span></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===================== HIGHLIGHTS STRIP ===================== -->
+    <section class="highlights" id="highlights" aria-label="School highlights">
+      <div class="container">
+        <ul class="highlights__grid">
+          <li class="highlight reveal"><span class="highlight__icon"><svg class="i"><use href="#i-grad"></use></svg></span><div><strong>Quality Education</strong><span>Learning with purpose</span></div></li>
+          <li class="highlight reveal"><span class="highlight__icon"><svg class="i"><use href="#i-target"></use></svg></span><div><strong>Holistic Growth</strong><span>Beyond the classroom</span></div></li>
+          <li class="highlight reveal"><span class="highlight__icon"><svg class="i"><use href="#i-home"></use></svg></span><div><strong>Supportive Community</strong><span>Growing together</span></div></li>
+          <li class="highlight reveal"><span class="highlight__icon"><svg class="i"><use href="#i-star"></use></svg></span><div><strong>Bright Aspirations</strong><span>Preparing for tomorrow</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 3. ABOUT ===================== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__media reveal reveal--left">
+          <figure class="media media--tall about__main">
+            <!-- Sample photo (royalty-free). EDIT: replace with a real school photo. -->
+            <img src="assets/images/about/campus.jpg" alt="The Almighty Matriculation School campus" loading="lazy">
+          </figure>
+          <figure class="media media--square about__inset">
+            <!-- Sample photo (royalty-free). EDIT: replace with a real school photo. -->
+            <img src="assets/images/about/students.jpg" alt="Students at the school" loading="lazy">
+          </figure>
+          <div class="about__badge">
+            <span class="about__badge-icon"><svg class="i"><use href="#i-award"></use></svg></span>
+            <div><strong>Learn · Lead · Succeed</strong><span>Our promise to every learner</span></div>
+          </div>
+        </div>
+
+        <div class="about__copy reveal reveal--right">
+          <p class="eyebrow">About Almighty School</p>
+          <h2 class="section-title" id="about-title">A strong foundation for a <em>lifetime of learning.</em></h2>
+          <p class="lead">
+            At The Almighty Matriculation School, Manapparai, we believe education is about more than academic achievement.
+            It is about nurturing curiosity, encouraging creativity, developing good values and helping
+            every learner move forward with confidence.
+          </p>
+          <!-- EDIT: add a short paragraph about the school's history, vision or mission -->
+          <p class="ph-block">[Add a short paragraph about the school's vision, mission or background.]</p>
+
+          <ul class="pillars">
+            <li><span class="pillars__icon"><svg class="i"><use href="#i-book-open"></use></svg></span><div><strong>Learn</strong><span>Build strong foundations through meaningful learning.</span></div></li>
+            <li><span class="pillars__icon"><svg class="i"><use href="#i-compass"></use></svg></span><div><strong>Explore</strong><span>Discover interests, talents and new possibilities.</span></div></li>
+            <li><span class="pillars__icon"><svg class="i"><use href="#i-trophy"></use></svg></span><div><strong>Achieve</strong><span>Grow with confidence, discipline and purpose.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. WHY CHOOSE ALMIGHTY ===================== -->
+    <section class="section section--tint why" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Why Choose Almighty</p>
+          <h2 class="section-title" id="why-title">An education built on <em>care, character and purpose.</em></h2>
+          <p>Our approach brings together strong academics, personal growth and a supportive environment where every child is encouraged to do their best.</p>
+        </header>
+
+        <div class="why__grid">
+          <article class="feature-card reveal"><span class="feature-card__num">01</span><span class="feature-card__icon"><svg class="i"><use href="#i-book"></use></svg></span><h3>Quality Education</h3><p>A focused learning environment that builds understanding, strong fundamentals and a genuine love of learning.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__num">02</span><span class="feature-card__icon"><svg class="i"><use href="#i-users"></use></svg></span><h3>Experienced Faculty</h3><p>Dedicated teachers who guide, encourage and support each learner through every stage of their school journey.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__num">03</span><span class="feature-card__icon"><svg class="i"><use href="#i-globe"></use></svg></span><h3>Holistic Development</h3><p>Balanced growth across academics, sports, arts and life skills so that children develop in every dimension.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__num">04</span><span class="feature-card__icon"><svg class="i"><use href="#i-user"></use></svg></span><h3>Student-Centred Learning</h3><p>Teaching that recognises individual strengths, encourages questions and helps every student learn at their best.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__num">05</span><span class="feature-card__icon"><svg class="i"><use href="#i-shield"></use></svg></span><h3>Discipline and Values</h3><p>Respect, responsibility and integrity nurtured in everyday school life to shape confident, caring individuals.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__num">06</span><span class="feature-card__icon"><svg class="i"><use href="#i-trend"></use></svg></span><h3>Future Readiness</h3><p>Building communication, critical thinking and digital skills that prepare students for the opportunities ahead.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. ACADEMIC PROGRAMMES ===================== -->
+    <section class="section academics" id="academics" aria-labelledby="academics-title">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">Academic Programmes</p>
+            <h2 class="section-title" id="academics-title">Every learner has the <em>potential to shine.</em></h2>
+          </div>
+          <p>Our school experience aims to balance classroom learning with skills, values and opportunities for personal development at every stage.</p>
+        </header>
+
+        <!-- EDIT: rename stages and class ranges to match the school's actual structure -->
+        <div class="academics__grid">
+          <article class="stage-card reveal">
+            <div class="stage-card__top"><span class="stage-card__icon"><svg class="i"><use href="#i-palette"></use></svg></span><span class="stage-card__num">01</span></div>
+            <p class="stage-card__tag">[Classes: e.g. LKG – UKG]</p>
+            <h3>Early Years</h3>
+            <p>A gentle, joyful start that builds curiosity, language, early numeracy and social confidence through play and exploration.</p>
+            <a class="link-arrow" href="#admissions">Enquire <svg class="i"><use href="#i-arrow-right"></use></svg></a>
+          </article>
+          <article class="stage-card reveal">
+            <div class="stage-card__top"><span class="stage-card__icon"><svg class="i"><use href="#i-book-open"></use></svg></span><span class="stage-card__num">02</span></div>
+            <p class="stage-card__tag">[Classes: e.g. I – V]</p>
+            <h3>Primary</h3>
+            <p>Strong foundations in reading, writing, mathematics and environmental awareness, with hands-on, engaging lessons.</p>
+            <a class="link-arrow" href="#admissions">Enquire <svg class="i"><use href="#i-arrow-right"></use></svg></a>
+          </article>
+          <article class="stage-card reveal">
+            <div class="stage-card__top"><span class="stage-card__icon"><svg class="i"><use href="#i-flask"></use></svg></span><span class="stage-card__num">03</span></div>
+            <p class="stage-card__tag">[Classes: e.g. VI – VIII]</p>
+            <h3>Middle School</h3>
+            <p>Deeper subject understanding, independent thinking and study habits that prepare students for higher classes.</p>
+            <a class="link-arrow" href="#admissions">Enquire <svg class="i"><use href="#i-arrow-right"></use></svg></a>
+          </article>
+          <article class="stage-card stage-card--feature reveal">
+            <div class="stage-card__top"><span class="stage-card__icon"><svg class="i"><use href="#i-grad"></use></svg></span><span class="stage-card__num">04</span></div>
+            <p class="stage-card__tag">[Classes: e.g. IX – XII]</p>
+            <h3>Secondary &amp; Higher Secondary</h3>
+            <p>Focused academic preparation and guidance to help students approach examinations and future choices with confidence.</p>
+            <a class="link-arrow" href="#admissions">Enquire <svg class="i"><use href="#i-arrow-right"></use></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. FACILITIES ===================== -->
+    <section class="section section--tint facilities" id="facilities" aria-labelledby="facilities-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">School Facilities</p>
+          <h2 class="section-title" id="facilities-title">Spaces designed for <em>learning and growth.</em></h2>
+          <p>A safe, well-organised campus that supports focused study, exploration and activity. <span class="ph">[Confirm the facilities listed below.]</span></p>
+        </header>
+
+        <div class="facilities__grid">
+          <article class="facility reveal">
+            <figure class="media media--card"><img src="assets/images/facilities/classrooms.jpg" alt="Classrooms" loading="lazy"></figure>
+            <div class="facility__body"><span class="facility__icon"><svg class="i"><use href="#i-building"></use></svg></span><h3>Classrooms</h3><p>Bright, well-organised learning spaces that support attention and participation.</p></div>
+          </article>
+          <article class="facility reveal">
+            <figure class="media media--card"><img src="assets/images/facilities/library.jpg" alt="Library" loading="lazy"></figure>
+            <div class="facility__body"><span class="facility__icon"><svg class="i"><use href="#i-book-open"></use></svg></span><h3>Library</h3><p>A calm space to read, research and build a lifelong habit of learning.</p></div>
+          </article>
+          <article class="facility reveal">
+            <figure class="media media--card"><img src="assets/images/facilities/science-lab.jpg" alt="Science laboratories" loading="lazy"></figure>
+            <div class="facility__body"><span class="facility__icon"><svg class="i"><use href="#i-flask"></use></svg></span><h3>Science Laboratories</h3><p>Hands-on experiments that bring scientific ideas to life.</p></div>
+          </article>
+          <article class="facility reveal">
+            <figure class="media media--card"><img src="assets/images/facilities/computer-lab.jpg" alt="Computer laboratory" loading="lazy"></figure>
+            <div class="facility__body"><span class="facility__icon"><svg class="i"><use href="#i-monitor"></use></svg></span><h3>Computer Laboratory</h3><p>Practical digital skills for confident, responsible technology use.</p></div>
+          </article>
+          <article class="facility reveal">
+            <figure class="media media--card"><img src="assets/images/facilities/sports.jpg" alt="Sports facilities" loading="lazy"></figure>
+            <div class="facility__body"><span class="facility__icon"><svg class="i"><use href="#i-ball"></use></svg></span><h3>Sports Facilities</h3><p>Space for physical activity, teamwork and healthy competition.</p></div>
+          </article>
+          <article class="facility reveal">
+            <figure class="media media--card"><img src="assets/images/facilities/campus.jpg" alt="Campus environment" loading="lazy"></figure>
+            <div class="facility__body"><span class="facility__icon"><svg class="i"><use href="#i-leaf"></use></svg></span><h3>Campus Environment</h3><p>A safe, clean and welcoming campus where students feel at home.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. SCHOOL LIFE ===================== -->
+    <section class="section life" id="school-life" aria-labelledby="life-title">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">School Life</p>
+            <h2 class="section-title" id="life-title">A vibrant school life that <em>builds confidence.</em></h2>
+          </div>
+          <p>Opportunities for students to explore creativity, communication, teamwork and individual interests well beyond the classroom.</p>
+        </header>
+
+        <div class="life__grid">
+          <article class="life-tile life-tile--lg reveal">
+            <figure class="media media--fill"><img src="assets/images/school-life/activities.jpg" alt="Student activities" loading="lazy"></figure>
+            <div class="life-tile__body"><span class="life-tile__tag">Every day</span><h3>Learning Together</h3><p>Clubs, assemblies and leadership opportunities that help every learner find their voice.</p></div>
+          </article>
+          <article class="life-tile reveal">
+            <figure class="media media--fill"><img src="assets/images/school-life/cultural.jpg" alt="Cultural activities" loading="lazy"></figure>
+            <div class="life-tile__body"><span class="life-tile__tag">Culture</span><h3>Cultural Activities</h3><p>Celebrating traditions, music, dance and performance.</p></div>
+          </article>
+          <article class="life-tile reveal">
+            <figure class="media media--fill"><img src="assets/images/school-life/competitions.jpg" alt="Competitions" loading="lazy"></figure>
+            <div class="life-tile__body"><span class="life-tile__tag">Excellence</span><h3>Competitions</h3><p>Quizzes, debates and contests that inspire students to excel.</p></div>
+          </article>
+          <article class="life-tile life-tile--wide reveal">
+            <figure class="media media--fill"><img src="assets/images/school-life/arts.jpg" alt="Arts and creativity" loading="lazy"></figure>
+            <div class="life-tile__body"><span class="life-tile__tag">Creativity</span><h3>Arts &amp; Creativity</h3><p>Drawing, craft and creative expression that build imagination.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. SPORTS & EXTRACURRICULAR ===================== -->
+    <section class="sports" id="sports" aria-labelledby="sports-title">
+      <div class="sports__bg" aria-hidden="true"></div>
+      <div class="container sports__inner">
+        <div class="sports__copy reveal reveal--left">
+          <p class="eyebrow eyebrow--light">Sports &amp; Extracurricular</p>
+          <h2 class="section-title section-title--light" id="sports-title">Building fitness, teamwork and <em>sportsmanship.</em></h2>
+          <p class="sports__lead">Physical education, games and a wide range of activities help students stay active, work as a team and discover talents beyond the classroom. <span class="ph ph--light">[Confirm the activities offered.]</span></p>
+          <figure class="media media--card sports__photo">
+            <img src="assets/images/school-life/sports.jpg" alt="Students playing sports" loading="lazy">
+          </figure>
+        </div>
+        <ul class="activity-grid">
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-run"></use></svg></span><strong>Athletics</strong><span>Track and field events</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-ball"></use></svg></span><strong>Team Games</strong><span>Teamwork on the field</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-heart"></use></svg></span><strong>Yoga &amp; Fitness</strong><span>Healthy body and mind</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-music"></use></svg></span><strong>Music &amp; Dance</strong><span>Rhythm and expression</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-palette"></use></svg></span><strong>Art &amp; Craft</strong><span>Imagination at work</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-megaphone"></use></svg></span><strong>Debate &amp; Elocution</strong><span>Confident communication</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-flask"></use></svg></span><strong>Science Club</strong><span>Curiosity in action</span></li>
+          <li class="activity reveal"><span class="activity__icon"><svg class="i"><use href="#i-leaf"></use></svg></span><strong>Eco Club</strong><span>Caring for our planet</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 10. GALLERY ===================== -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">School Gallery</p>
+            <h2 class="section-title" id="gallery-title">Moments from <em>life at Almighty.</em></h2>
+          </div>
+          <div class="gallery__filters" role="group" aria-label="Filter gallery">
+            <button class="chip is-active" type="button" data-filter="all">All</button>
+            <button class="chip" type="button" data-filter="campus">Campus</button>
+            <button class="chip" type="button" data-filter="events">Events</button>
+            <button class="chip" type="button" data-filter="activities">Activities</button>
+          </div>
+        </header>
+
+        <!-- Sample royalty-free photos. EDIT: replace assets/images/gallery/gallery-1.jpg … gallery-8.jpg with real school photos and update captions and data-cat -->
+        <div class="gallery__grid" id="gallery-grid">
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-cat="campus" data-caption="Campus view"><figure class="media media--fill"><img src="assets/images/gallery/gallery-1.jpg" alt="Campus view" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item reveal" type="button" data-cat="events" data-caption="Stage performance"><figure class="media media--fill"><img src="assets/images/gallery/gallery-2.jpg" alt="Stage performance" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item gallery__item--tall reveal" type="button" data-cat="activities" data-caption="Classroom learning"><figure class="media media--fill"><img src="assets/images/gallery/gallery-3.jpg" alt="Classroom learning" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item reveal" type="button" data-cat="campus" data-caption="School building"><figure class="media media--fill"><img src="assets/images/gallery/gallery-4.jpg" alt="School building" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item reveal" type="button" data-cat="events" data-caption="Basketball practice"><figure class="media media--fill"><img src="assets/images/gallery/gallery-5.jpg" alt="Basketball practice" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item reveal" type="button" data-cat="activities" data-caption="Art and craft time"><figure class="media media--fill"><img src="assets/images/gallery/gallery-6.jpg" alt="Art and craft time" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-cat="events" data-caption="Students in class"><figure class="media media--fill"><img src="assets/images/gallery/gallery-7.jpg" alt="Students in class" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-cat="activities" data-caption="Reading together"><figure class="media media--fill"><img src="assets/images/gallery/gallery-8.jpg" alt="Reading together" loading="lazy"></figure><span class="gallery__zoom"><svg class="i"><use href="#i-search"></use></svg></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 11. EVENTS & ANNOUNCEMENTS ===================== -->
+    <section class="section section--tint events" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">Events &amp; Announcements</p>
+            <h2 class="section-title" id="events-title">What's happening <em>at Almighty.</em></h2>
+          </div>
+          <p>Upcoming events and notices from the school office.</p>
+        </header>
+
+        <div class="events__layout">
+          <!-- Rendered by js/main.js. Entries published from the admin dashboard (demo, this browser only)
+               appear here; otherwise editable sample placeholders are shown. -->
+          <div class="events__list" id="events-list" aria-live="polite"></div>
+          <aside class="notice-board reveal" aria-labelledby="notice-title">
+            <div class="notice-board__head">
+              <span class="notice-board__icon"><svg class="i"><use href="#i-megaphone"></use></svg></span>
+              <h3 id="notice-title">Notice Board</h3>
+            </div>
+            <ul class="notice-board__list" id="notice-list"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 12. ADMISSIONS ===================== -->
+    <section class="admissions" id="admissions" aria-labelledby="admissions-title">
+      <div class="admissions__deco" aria-hidden="true"></div>
+      <div class="container admissions__inner">
+        <div class="admissions__copy reveal reveal--left">
+          <p class="eyebrow eyebrow--light">Admissions</p>
+          <h2 class="section-title section-title--light" id="admissions-title">Begin your child's learning journey <em>with Almighty.</em></h2>
+          <p class="admissions__lead">
+            We welcome families who are looking for a caring, values-driven learning environment.
+            Get in touch with the school office to learn more about admissions and our school community.
+          </p>
+
+          <!-- EDIT: confirm or rewrite these steps to match the school's admission process -->
+          <ol class="steps">
+            <li><span class="steps__num">1</span><div><strong>Enquire</strong><span>Send an enquiry or contact the school office.</span></div></li>
+            <li><span class="steps__num">2</span><div><strong>Visit</strong><span>Visit the campus and meet our team.</span></div></li>
+            <li><span class="steps__num">3</span><div><strong>Apply</strong><span>Complete the admission formalities.</span></div></li>
+          </ol>
+
+          <ul class="admissions__contact">
+            <li><span>Admissions Office</span><strong><a href="tel:+918098062321">+91 80980 62321</a></strong></li>
+            <li><span>Email</span><strong>[Add admissions email]</strong></li>
+            <li><span>Office Hours</span><strong>9:00 AM to 4:00 PM</strong></li>
+          </ul>
+        </div>
+
+        <!-- Frontend-only enquiry form. Not connected to any server.
+             FUTURE BACKEND: send the form data to the school's form/email service in js/main.js (section "Enquiry form"). -->
+        <form class="enquiry reveal reveal--right" id="enquiry-form" novalidate>
+          <div class="enquiry__head">
+            <h3 class="enquiry__title">Admissions Enquiry</h3>
+            <p class="enquiry__sub">Share a few details and the school office can get back to you.</p>
+          </div>
+          <div class="field">
+            <label for="parent-name">Parent / Guardian Name</label>
+            <input id="parent-name" name="parent_name" type="text" autocomplete="name" required>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="optional">(optional)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email">
+              <span class="field__error" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="grade">Class Seeking Admission</label>
+            <select id="grade" name="grade" required>
+              <option value="">Select a class</option>
+              <!-- EDIT: confirm the classes offered -->
+              <option>LKG</option><option>UKG</option>
+              <option>Class I</option><option>Class II</option><option>Class III</option><option>Class IV</option><option>Class V</option>
+              <option>Class VI</option><option>Class VII</option><option>Class VIII</option><option>Class IX</option><option>Class X</option>
+              <option>Class XI</option><option>Class XII</option>
+            </select>
+            <span class="field__error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message <span class="optional">(optional)</span></label>
+            <textarea id="message" name="message" rows="3"></textarea>
+          </div>
+          <button class="btn btn--gold btn--block btn--lg" type="submit">Send Enquiry <svg class="i arrow"><use href="#i-send"></use></svg></button>
+          <p class="enquiry__status" id="enquiry-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== 13. TESTIMONIALS — SAMPLE names, quotes and sketch illustrations. Replace with real, approved testimonials. ===================== -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="section-title" id="testimonials-title">What our <em>community says.</em></h2>
+          <p>Words from parents and students in the Almighty family.</p>
+        </header>
+
+        <div class="testimonials__slider" id="t-slider">
+          <div class="testimonials__track" id="t-track">
+            <figure class="quote-card">
+              <svg class="i quote-card__mark" aria-hidden="true"><use href="#i-quote"></use></svg>
+              <div class="quote-card__stars" aria-hidden="true"><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg></div>
+              <blockquote><p>My son has become more confident and curious since joining Almighty. The teachers know every child by name and keep us informed about his progress.</p></blockquote>
+              <figcaption><img class="quote-card__photo" src="assets/images/testimonials/avatar-male-4.svg" alt="" width="52" height="52" loading="lazy"><span><strong>Mr. Senthil Kumar R.</strong><small>Parent of a Class V student</small></span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <svg class="i quote-card__mark" aria-hidden="true"><use href="#i-quote"></use></svg>
+              <div class="quote-card__stars" aria-hidden="true"><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg></div>
+              <blockquote><p>The teachers explain every concept patiently and push us to do our best. I enjoy the science club and the sports activities as much as my classes.</p></blockquote>
+              <figcaption><img class="quote-card__photo" src="assets/images/testimonials/avatar-male-1.svg" alt="" width="52" height="52" loading="lazy"><span><strong>Arjun M.</strong><small>Student, Class XI</small></span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <svg class="i quote-card__mark" aria-hidden="true"><use href="#i-quote"></use></svg>
+              <div class="quote-card__stars" aria-hidden="true"><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg></div>
+              <blockquote><p>Discipline and values are taught here along with academics. We are happy with the caring environment and the way the school supports each student.</p></blockquote>
+              <figcaption><img class="quote-card__photo" src="assets/images/testimonials/avatar-male-3.svg" alt="" width="52" height="52" loading="lazy"><span><strong>Mr. Rajesh Babu K.</strong><small>Parent of a Class VIII student</small></span></figcaption>
+            </figure>
+            <figure class="quote-card">
+              <svg class="i quote-card__mark" aria-hidden="true"><use href="#i-quote"></use></svg>
+              <div class="quote-card__stars" aria-hidden="true"><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg><svg class="i"><use href="#i-star"></use></svg></div>
+              <blockquote><p>Almighty gave me a strong foundation and the habit of working hard. I still remember the encouragement I received from my teachers.</p></blockquote>
+              <figcaption><img class="quote-card__photo" src="assets/images/testimonials/avatar-male-2.svg" alt="" width="52" height="52" loading="lazy"><span><strong>Vignesh S.</strong><small>Alumnus, Batch of 2022</small></span></figcaption>
+            </figure>
+          </div>
+          <div class="testimonials__controls">
+            <button class="round-btn" type="button" id="t-prev" aria-label="Previous testimonial"><svg class="i"><use href="#i-chev-left"></use></svg></button>
+            <div class="testimonials__dots" id="t-dots"></div>
+            <button class="round-btn" type="button" id="t-next" aria-label="Next testimonial"><svg class="i"><use href="#i-chev-right"></use></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 14. CONTACT ===================== -->
+    <section class="section section--tint contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__info reveal reveal--left">
+          <p class="eyebrow">Contact Us</p>
+          <h2 class="section-title" id="contact-title">We'd be glad to <em>hear from you.</em></h2>
+          <p class="lead">Reach out to the school office for admissions, general information or to arrange a campus visit.</p>
+
+          <ul class="contact-list">
+            <li><span class="contact-list__icon"><svg class="i"><use href="#i-pin"></use></svg></span><div><strong>School Address</strong><span>Viralimalai - Manapparai Rd, Anna Nagar, Manapparai, Tamil Nadu 621306</span><a href="https://maps.app.goo.gl/13FLswKKWuo9QWs58" target="_blank" rel="noopener" class="contact-list__map">View on Google Maps →</a></div></li>
+            <li><span class="contact-list__icon"><svg class="i"><use href="#i-phone"></use></svg></span><div><strong>Phone</strong><a href="tel:+918098062321">+91 80980 62321</a></div></li>
+            <li><span class="contact-list__icon"><svg class="i"><use href="#i-mail"></use></svg></span><div><strong>Email</strong><a href="mailto:almightyschooltrichy@gmail.com">almightyschooltrichy@gmail.com</a></div></li>
+            <li><span class="contact-list__icon"><svg class="i"><use href="#i-clock"></use></svg></span><div><strong>Office Hours</strong><span>9:00 AM to 4:00 PM</span></div></li>
+          </ul>
+        </div>
+
+        <div class="contact__map reveal reveal--right">
+          <!-- Google Maps embed for the school address (needs an internet connection).
+               To use an exact pin: Google Maps → Share → Embed a map → paste that <iframe> here instead. -->
+          <iframe class="contact__iframe" src="https://www.google.com/maps?q=Viralimalai%20-%20Manapparai%20Rd%2C%20Anna%20Nagar%2C%20Manapparai%2C%20Tamil%20Nadu%20621306&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to The Almighty Matriculation School, Manapparai" allowfullscreen></iframe>
+          <a class="map-link" href="https://maps.app.goo.gl/13FLswKKWuo9QWs58" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"></use></svg> Open in Google Maps</a>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 15. FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta reveal">
+        <div>
+          <h2>Ready to be part of the <em>Almighty family?</em></h2>
+          <p>Contact the school to know more about admissions and the school community.</p>
+        </div>
+        <a class="btn btn--gold btn--lg" href="#admissions">Admissions Enquiry <svg class="i arrow"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="#home" aria-label="The Almighty Matriculation School home">
+            <span class="crest" aria-hidden="true">A</span>
+            <span class="brand__name"><small>The</small><strong>Almighty</strong><span>Matriculation School · Manapparai</span></span>
+          </a>
+          <p>Inspiring young minds and building bright futures through learning, values and opportunity.</p>
+          <!-- EDIT: add the school's social media links, or delete this list -->
+          <ul class="socials" aria-label="Social media">
+            <li><a href="#" aria-label="Facebook (add link)"><svg class="i"><use href="#i-facebook"></use></svg></a></li>
+            <li><a href="#" aria-label="Instagram (add link)"><svg class="i"><use href="#i-instagram"></use></svg></a></li>
+            <li><a href="#" aria-label="YouTube (add link)"><svg class="i"><use href="#i-youtube"></use></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#school-life">School Life</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer__links">
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="admin-login.html">Admin Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer__contact">
+            <li><svg class="i"><use href="#i-pin"></use></svg><a href="https://maps.app.goo.gl/13FLswKKWuo9QWs58" target="_blank" rel="noopener">Viralimalai - Manapparai Rd, Anna Nagar, Manapparai, Tamil Nadu 621306</a></li>
+            <li><svg class="i"><use href="#i-phone"></use></svg><a href="tel:+918098062321">+91 80980 62321</a></li>
+            <li><svg class="i"><use href="#i-mail"></use></svg><a href="mailto:almightyschooltrichy@gmail.com">almightyschooltrichy@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> The Almighty Matriculation School, Manapparai. All rights reserved.</p>
+        <a href="#home" class="footer__top">Back to top <svg class="i"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><svg class="i"><use href="#i-arrow-up"></use></svg></a>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close"><svg class="i"><use href="#i-x"></use></svg></button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous image"><svg class="i"><use href="#i-chev-left"></use></svg></button>
+    <figure class="lightbox__figure">
+      <div class="lightbox__stage"></div>
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next image"><svg class="i"><use href="#i-chev-right"></use></svg></button>
+  </div>
+</body>
+</html>

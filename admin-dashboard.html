@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071A3D">
+  <meta name="robots" content="noindex">
+  <title>Dashboard | Almighty School Administration</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script src="js/auth-demo.js"></script>
+  <script>
+    // Demo route guard: without a demo session, go back to the login page.
+    // FUTURE BACKEND: the server must protect this page and every data request.
+    window.AMS_SESSION = window.AuthDemo.guard('admin-login.html');
+  </script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="js/icons.js"></script>
+  <script src="js/demo-store.js" defer></script>
+  <script src="assets/vendor/chart.umd.min.js" defer></script>
+  <script src="js/dashboard/ui.js" defer></script>
+  <script src="js/dashboard/pages-people.js" defer></script>
+  <script src="js/dashboard/pages-academic.js" defer></script>
+  <script src="js/dashboard/pages-office.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="dash">
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <!-- Boot loader -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <span class="crest">A</span>
+    <div class="boot__bar"><span></span></div>
+    <p>Loading administration portal…</p>
+  </div>
+
+  <!-- ===================== SIDEBAR ===================== -->
+  <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation">
+    <div class="sidebar__brand">
+      <a href="#dashboard" class="sidebar__logo" aria-label="Dashboard home">
+        <span class="crest">A</span>
+        <span class="sidebar__name"><small>The</small><strong>Almighty</strong><span>School Admin</span></span>
+      </a>
+      <button class="sidebar__collapse" id="collapse-btn" type="button" aria-label="Collapse sidebar" aria-expanded="true">
+        <svg class="i"><use href="#i-chev-dbl-left"></use></svg>
+      </button>
+    </div>
+
+    <nav class="sidebar__nav" id="side-nav">
+      <p class="sidebar__label">Overview</p>
+      <a href="#dashboard" data-route="dashboard" data-tip="Dashboard"><svg class="i"><use href="#i-home"></use></svg><span>Dashboard</span></a>
+      <p class="sidebar__label">People</p>
+      <a href="#students" data-route="students" data-tip="Student Management"><svg class="i"><use href="#i-grad"></use></svg><span>Student Management</span></a>
+      <a href="#teachers" data-route="teachers" data-tip="Teacher Management"><svg class="i"><use href="#i-teacher"></use></svg><span>Teacher Management</span></a>
+      <a href="#classes" data-route="classes" data-tip="Classes &amp; Sections"><svg class="i"><use href="#i-layers"></use></svg><span>Classes &amp; Sections</span></a>
+      <p class="sidebar__label">Academics</p>
+      <a href="#attendance" data-route="attendance" data-tip="Attendance"><svg class="i"><use href="#i-cal-check"></use></svg><span>Attendance</span></a>
+      <a href="#exams" data-route="exams" data-tip="Examinations &amp; Results"><svg class="i"><use href="#i-exam"></use></svg><span>Examinations &amp; Results</span></a>
+      <a href="#fees" data-route="fees" data-tip="Fees Management"><svg class="i"><use href="#i-wallet"></use></svg><span>Fees Management</span></a>
+      <a href="#timetable" data-route="timetable" data-tip="Timetable"><svg class="i"><use href="#i-table"></use></svg><span>Timetable</span></a>
+      <a href="#homework" data-route="homework" data-tip="Homework &amp; Assignments"><svg class="i"><use href="#i-pen"></use></svg><span>Homework &amp; Assignments</span></a>
+      <p class="sidebar__label">Communication</p>
+      <a href="#events" data-route="events" data-tip="Events &amp; Calendar"><svg class="i"><use href="#i-calendar"></use></svg><span>Events &amp; Calendar</span></a>
+      <a href="#announcements" data-route="announcements" data-tip="Announcements"><svg class="i"><use href="#i-megaphone"></use></svg><span>Announcements</span></a>
+      <a href="#parents" data-route="parents" data-tip="Parent Information"><svg class="i"><use href="#i-family"></use></svg><span>Parent Information</span></a>
+      <p class="sidebar__label">Administration</p>
+      <a href="#staff" data-route="staff" data-tip="Staff Management"><svg class="i"><use href="#i-briefcase"></use></svg><span>Staff Management</span></a>
+      <a href="#reports" data-route="reports" data-tip="Reports &amp; Analytics"><svg class="i"><use href="#i-report"></use></svg><span>Reports &amp; Analytics</span></a>
+      <a href="#settings" data-route="settings" data-tip="School Settings"><svg class="i"><use href="#i-settings"></use></svg><span>School Settings</span></a>
+      <button type="button" class="sidebar__logout" id="logout-btn" data-tip="Logout"><svg class="i"><use href="#i-logout"></use></svg><span>Logout</span></button>
+    </nav>
+
+    <div class="sidebar__foot">
+      <div class="sidebar__demo">
+        <svg class="i"><use href="#i-info"></use></svg>
+        <span><strong>Demo mode</strong>Sample data stored in this browser only.</span>
+      </div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <!-- ===================== MAIN ===================== -->
+  <div class="main">
+    <header class="topbar">
+      <button class="topbar__menu" id="menu-btn" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"><svg class="i"><use href="#i-menu"></use></svg></button>
+
+      <div class="search" id="search">
+        <svg class="i search__icon"><use href="#i-search"></use></svg>
+        <input type="search" id="global-search" placeholder="Search students, teachers, staff…" aria-label="Search students, teachers and staff" autocomplete="off">
+        <kbd>/</kbd>
+        <div class="search__results" id="search-results" role="listbox" hidden></div>
+      </div>
+
+      <div class="topbar__right">
+        <label class="year-select">
+          <svg class="i"><use href="#i-calendar"></use></svg>
+          <span class="sr-only">Academic year</span>
+          <select id="year-select" aria-label="Academic year"></select>
+        </label>
+        <span class="demo-tag topbar__demo">Demo data</span>
+
+        <div class="dropdown" id="notif-dd">
+          <button class="icon-btn" id="notif-btn" type="button" aria-label="Notifications" aria-haspopup="true" aria-expanded="false">
+            <svg class="i"><use href="#i-bell"></use></svg><span class="icon-btn__dot" id="notif-dot"></span>
+          </button>
+          <div class="dropdown__menu notif" id="notif-panel" hidden>
+            <div class="notif__head"><strong>Notifications</strong><button type="button" class="link-btn" id="notif-read">Mark all read</button></div>
+            <ul class="notif__list" id="notif-list"></ul>
+            <p class="notif__foot">Sample notifications · real alerts need a backend</p>
+          </div>
+        </div>
+
+        <div class="dropdown" id="profile-dd">
+          <button class="profile" id="profile-btn" type="button" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar" id="profile-avatar">SA</span>
+            <span class="profile__text"><strong id="profile-name">Administrator</strong><small id="profile-role">Admin</small></span>
+            <svg class="i"><use href="#i-chev-down"></use></svg>
+          </button>
+          <div class="dropdown__menu" id="profile-menu" hidden>
+            <a href="#settings" class="dropdown__item"><svg class="i"><use href="#i-settings"></use></svg> School Settings</a>
+            <a href="index.html" class="dropdown__item" target="_blank" rel="noopener"><svg class="i"><use href="#i-globe"></use></svg> View Website</a>
+            <hr>
+            <button type="button" class="dropdown__item dropdown__item--danger" id="profile-logout"><svg class="i"><use href="#i-logout"></use></svg> Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="year-banner" id="year-banner" hidden>
+      <svg class="i"><use href="#i-info"></use></svg>
+      <span>You are viewing an archived academic year. In this demo only the current year has sample data; archived records need the future backend.</span>
+    </div>
+
+    <main class="view" id="view" tabindex="-1" aria-live="polite"></main>
+  </div>
+
+  <!-- Modal / confirm / toast roots (filled by js/dashboard/ui.js) -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden></div>
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>
